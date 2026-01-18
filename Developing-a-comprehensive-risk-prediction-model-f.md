@@ -6,7 +6,7 @@
 
 **Status:** maintained
 
-**Input formats:** -
+**Input formats:** NN Model (Unknown fmt)
 
 **Used for:** verification of neural networks
 
