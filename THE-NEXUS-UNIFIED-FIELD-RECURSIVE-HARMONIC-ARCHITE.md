@@ -6,7 +6,7 @@
 
 **Status:** maintained
 
-**Input formats:** C, Solidity
+**Input formats:** C
 
 **Used for:** finding complexity bounds
 

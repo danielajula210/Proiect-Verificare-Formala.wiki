@@ -6,7 +6,7 @@
 
 **Status:** maintained
 
-**Input formats:** C / Integer Transition Systems
+**Input formats:** -
 
 **Used for:** proving (non-)termination, finding complexity bounds, verification of neural networks
 

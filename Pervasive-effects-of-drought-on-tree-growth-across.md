@@ -6,7 +6,7 @@
 
 **Status:** legacy
 
-**Input formats:** NN Model (Unknown fmt)
+**Input formats:** -
 
 **Used for:** verification of neural networks
 

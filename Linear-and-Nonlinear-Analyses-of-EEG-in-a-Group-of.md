@@ -6,7 +6,7 @@
 
 **Status:** maintained
 
-**Input formats:** NN Model (Unknown fmt)
+**Input formats:** -
 
 **Used for:** finding complexity bounds, verification of neural networks
 

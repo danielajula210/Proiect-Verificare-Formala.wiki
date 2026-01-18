@@ -6,7 +6,7 @@
 
 **Status:** maintained
 
-**Input formats:** Horn Clauses
+**Input formats:** C (preprocessed), Horn Clauses
 
 **Used for:** proving (non-)termination
 
