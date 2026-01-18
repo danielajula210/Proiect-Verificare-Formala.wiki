@@ -6,7 +6,7 @@
 
 **Status:** maintained
 
-**Input formats:** C, CNF
+**Input formats:** C
 
 **Used for:** functional verification, program correctness, QBF evaluation
 

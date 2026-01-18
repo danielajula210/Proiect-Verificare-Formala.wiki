@@ -6,7 +6,7 @@
 
 **Status:** maintained
 
-**Input formats:** C, Python
+**Input formats:** -
 
 **Used for:** functional verification, program correctness, verification of neural networks
 

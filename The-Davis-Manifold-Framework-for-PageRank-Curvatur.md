@@ -6,7 +6,7 @@
 
 **Status:** maintained
 
-**Input formats:** C
+**Input formats:** C, Rust
 
 **Used for:** functional verification, program correctness, finding complexity bounds
 

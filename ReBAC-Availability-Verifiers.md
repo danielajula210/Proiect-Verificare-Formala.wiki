@@ -6,7 +6,7 @@
 
 **Status:** legacy
 
-**Input formats:** CNF
+**Input formats:** Java
 
 **Used for:** QBF evaluation
 

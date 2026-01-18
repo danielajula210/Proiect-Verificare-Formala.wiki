@@ -6,7 +6,7 @@
 
 **Status:** maintained
 
-**Input formats:** CNF
+**Input formats:** -
 
 **Used for:** QBF evaluation
 

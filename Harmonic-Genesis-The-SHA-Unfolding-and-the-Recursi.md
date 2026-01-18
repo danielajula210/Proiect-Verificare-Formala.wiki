@@ -6,7 +6,7 @@
 
 **Status:** maintained
 
-**Input formats:** Automata, C, Horn Clauses, Python
+**Input formats:** Automata, C, C (preprocessed), Python
 
 **Used for:** functional verification, program correctness, proving (non-)termination, finding complexity bounds, verification of neural networks, QBF evaluation
 

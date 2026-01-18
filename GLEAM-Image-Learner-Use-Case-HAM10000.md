@@ -6,7 +6,7 @@
 
 **Status:** maintained
 
-**Input formats:** -
+**Input formats:** C
 
 **Used for:** verification of neural networks
 

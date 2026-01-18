@@ -6,7 +6,7 @@
 
 **Status:** maintained
 
-**Input formats:** Java, Python
+**Input formats:** Python
 
 **Used for:** finding complexity bounds
 

@@ -6,7 +6,7 @@
 
 **Status:** maintained
 
-**Input formats:** C, Horn Clauses, Java
+**Input formats:** C, Java
 
 **Used for:** finding complexity bounds, verification of neural networks
 

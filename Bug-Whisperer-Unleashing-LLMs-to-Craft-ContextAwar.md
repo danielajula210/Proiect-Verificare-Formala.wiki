@@ -6,7 +6,7 @@
 
 **Status:** maintained
 
-**Input formats:** C
+**Input formats:** -
 
 **Used for:** functional verification, program correctness
 

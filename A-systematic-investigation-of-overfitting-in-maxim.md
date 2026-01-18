@@ -6,7 +6,7 @@
 
 **Status:** maintained
 
-**Input formats:** XML
+**Input formats:** -
 
 **Used for:** proving (non-)termination
 

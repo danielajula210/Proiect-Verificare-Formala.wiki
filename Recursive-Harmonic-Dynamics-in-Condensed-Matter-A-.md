@@ -6,7 +6,7 @@
 
 **Status:** maintained
 
-**Input formats:** Horn Clauses
+**Input formats:** -
 
 **Used for:** proving (non-)termination, finding complexity bounds, verification of neural networks
 

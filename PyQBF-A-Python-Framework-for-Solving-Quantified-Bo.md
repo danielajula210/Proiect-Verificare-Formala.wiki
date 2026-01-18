@@ -6,7 +6,7 @@
 
 **Status:** maintained
 
-**Input formats:** CNF, Python
+**Input formats:** C, Python
 
 **Used for:** QBF evaluation
 
