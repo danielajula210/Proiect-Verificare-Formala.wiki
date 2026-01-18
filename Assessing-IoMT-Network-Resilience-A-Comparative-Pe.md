@@ -1,4 +1,4 @@
-# Assessing IoMT Network Resilience: A Comparative Performance Analysis of Simulated Attacks using NS-3 [APPENDIX]
+# Assessing IoMT Network Resilience: A Comparative Performance Analysis of Simulated Attacks using NS-3 (APPENDIX)
 
 **Website:** [https://doi.org/10.5281/zenodo.17220132](https://doi.org/10.5281/zenodo.17220132)
 

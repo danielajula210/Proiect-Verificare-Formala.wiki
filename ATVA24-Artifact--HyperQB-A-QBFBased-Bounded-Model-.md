@@ -1,4 +1,4 @@
-# [ ATVA24 Artifact ] HyperQB: A QBF-Based Bounded Model Checker for Hyperproperties
+# ( ATVA24 Artifact ) HyperQB: A QBF-Based Bounded Model Checker for Hyperproperties
 
 **Website:** [https://doi.org/10.5281/zenodo.11282197](https://doi.org/10.5281/zenodo.11282197)
 
