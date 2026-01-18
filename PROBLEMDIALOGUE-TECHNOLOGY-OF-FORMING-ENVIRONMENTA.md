@@ -1,0 +1,18 @@
+# PROBLEM-DIALOGUE TECHNOLOGY OF FORMING ENVIRONMENTAL COMPETENCE AMONG SPECIALISTS FOR WORK IN THE ARCTIC AND SUBARCTIC CONDITIONS OF THE RUSSIAN FEDERATION
+
+**Website:** [https://doi.org/10.52571/PTQ.v16.n32.2019.380_Periodico32_pgs_362_374.pdf](https://doi.org/10.52571/PTQ.v16.n32.2019.380_Periodico32_pgs_362_374.pdf)
+
+**Authors:** Petrov, Sergei A., Mamaeva, Natali L., Narushko, Maksim V.
+
+**Status:** legacy
+
+**Input formats:** -
+
+**Used for:** functional verification, program correctness, finding complexity bounds
+
+### Description
+The economic development of the Arctic and the related disturbances in the natural equilibrium of northern ecosystems have become a source of environmental problems that have now become global. In this regard the urgent question is about finding an affordable and effective learning technology aimed at developing humanistic personality-oriented education. In order to discuss the technology of environmental education as a means of ensuring environmental safety environmental management and sustainable development of the Arctic we proposed a questionnaire for obtaining primary environmental and health information the key point in which is the relationship of ecology and health. Approbation of the problem-dialogue technology of learning allowed on the basis of clarifying environmental opinions and assessments value orientations attitudes dispositions and stimulating cognitive motivation on the substantive content to achieve competences to ensure the environmental safety of northern ecosystems during the economic activities of enterprises of the fuel and energy complex. This is especially important in the conditions of the Far North with difficult climatic conditions (geomagnetic background sudden temperature changes strong wind loads the presence of permafrost etc.) and the rapid development of the oil and gas complex (in particular high accident rate associated with the complexity of technical devices the use of extreme operating conditions strong environmental influences flammability and explosive hazards of mined products human factor).  --- Resumo ---  O desenvolvimento econômico do Ártico e as perturbações relacionadas no equilíbrio natural dos ecossistemas do norte tornaram-se uma fonte de problemas ambientais que agora se tornaram globais. A esse respeito, a questão urgente é encontrar uma tecnologia de aprendizado acessível e eficaz, voltada para o desenvolvimento de uma educação humanista, voltada para a personalidade. A fim de discutir a tecnologia de educação ambiental, como meio de garantir a segurança, a gestão ambiental e o desenvolvimento sustentável do Ártico, propusemos um questionário para obter informações ambientais e de saúde primárias, o ponto-chave em que a relação de ecologia e saúde. A aprovação do problema-diálogo de tecnologia de aprendizagem permitiu, com base em opiniões e avaliações ambientais esclarecer, orientações de valor, atitudes, disposições e estimular a motivação cognitiva no conteúdo substantivo, para alcançar competências e garantir a segurança ambiental dos ecossistemas do norte durante a realização de economia atividades das empresas do complexo de energia e combustíveis. Isto é especialmente importante nas condições do Extremo Norte com condições climáticas difíceis (fundo geomagnético, mudanças repentinas de temperatura, fortes cargas de vento, presença de gelo permanente, etc.) e o rápido desenvolvimento do complexo de petróleo e gás (em particular, alta taxa de acidentes associada à complexidade de dispositivos técnicos, o uso de condições operacionais extremas, fortes influências ambientais, riscos de inflamabilidade e explosão de produtos minados, fator humano).
+
+
+---
+*Last updated: 2019-01-01*
